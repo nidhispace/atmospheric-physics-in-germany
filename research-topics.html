@@ -31,14 +31,77 @@
   <div class="wrap">
     <p class="eyebrow">Master's Theses · PhD Projects · Research Frontiers</p>
     <h1>Research Topics in Atmospheric Physics</h1>
-    <p class="lead">From nanoscale aerosol chemistry and ice-core paleoclimate records to satellite Earth observation and AI weather models—explore the active research areas you can work on at German universities and institutes.</p>
+    <p class="lead">From microscopic aerosol droplets and ancient ice cores to orbiting satellites and AI weather models—see at a glance what atmospheric physicists actually study in Germany and which tools they use.</p>
   </div>
 </header>
 
 <section>
   <div class="wrap">
-    <h2>Browse by Research Theme</h2>
-    <p class="sub">Filter topics by discipline. Notice how German groups split naturally into <strong>instrument/experimental</strong>, <strong>chemistry/aerosol</strong>, <strong>climate/mesoscale modelling</strong>, and <strong>satellite/AI</strong> tracks.</p>
+    <h2>At a Glance: From Molecules to Satellites</h2>
+    <p class="sub">Atmospheric research spans 12 orders of magnitude in size. Every topic below fits into one of these three connected scales.</p>
+
+    <div class="diagram-card">
+      <h4>The Three Scales of Atmospheric Research</h4>
+      <svg viewBox="0 0 960 210" width="100%" role="img" aria-label="Animated scale diagram from nanoscale aerosols to cloud scale and planetary satellite scale">
+        <defs>
+          <linearGradient id="scaleLine" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#083a66"/>
+            <stop offset="50%" stop-color="#0b4f8a"/>
+            <stop offset="100%" stop-color="#0e7c5a"/>
+          </linearGradient>
+        </defs>
+
+        <line x1="150" y1="54" x2="810" y2="54" stroke="url(#scaleLine)" stroke-width="4" stroke-linecap="round"/>
+
+        <circle cx="160" cy="54" r="18" fill="#e8f0f9" class="pulse-dot"/>
+        <circle cx="160" cy="54" r="10" fill="#083a66"/>
+        <rect x="30" y="88" width="260" height="106" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="160" y="114" text-anchor="middle" fill="#083a66" font-size="13.5" font-weight="800">1. Nanoscale (1 nm – 10 µm)</text>
+        <text x="160" y="136" text-anchor="middle" fill="#1a1f2b" font-size="12" font-weight="600">Aerosols, SOA &amp; Ice Cores</text>
+        <text x="160" y="156" text-anchor="middle" fill="#5a6475" font-size="11.5">Mass spectrometry, PM2.5 health,</text>
+        <text x="160" y="174" text-anchor="middle" fill="#5a6475" font-size="11.5">trace metals &amp; nucleation</text>
+
+        <circle cx="480" cy="54" r="18" fill="#e8f0f9" class="pulse-dot" style="animation-delay:0.8s"/>
+        <circle cx="480" cy="54" r="10" fill="#0b4f8a"/>
+        <rect x="350" y="88" width="260" height="106" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+        <text x="480" y="114" text-anchor="middle" fill="#0b4f8a" font-size="13.5" font-weight="800">2. Mesoscale (100 m – 100 km)</text>
+        <text x="480" y="136" text-anchor="middle" fill="#1a1f2b" font-size="12" font-weight="600">Clouds, Storms &amp; Wind</text>
+        <text x="480" y="156" text-anchor="middle" fill="#5a6475" font-size="11.5">Heavy rainfall, convection, lidar,</text>
+        <text x="480" y="174" text-anchor="middle" fill="#5a6475" font-size="11.5">boundary layer &amp; wind energy</text>
+
+        <circle cx="800" cy="54" r="18" fill="#ecfdf5" class="pulse-dot" style="animation-delay:1.6s"/>
+        <circle cx="800" cy="54" r="10" fill="#0e7c5a"/>
+        <rect x="670" y="88" width="260" height="106" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>
+        <text x="800" y="114" text-anchor="middle" fill="#065f46" font-size="13.5" font-weight="800">3. Planetary (100 km – Global)</text>
+        <text x="800" y="136" text-anchor="middle" fill="#064e3b" font-size="12" font-weight="600">Satellites, Climate &amp; AI</text>
+        <text x="800" y="156" text-anchor="middle" fill="#065f46" font-size="11.5">Meteosat/Sentinel retrievals,</text>
+        <text x="800" y="174" text-anchor="middle" fill="#065f46" font-size="11.5">global climate &amp; AI forecasting</text>
+      </svg>
+    </div>
+
+    <div class="grid g2" style="margin-top:24px">
+      <div class="card">
+        <div class="feature-img" style="margin-bottom:14px">
+          <img src="assets/images/research-aerosols-lab.jpg" alt="Atmospheric chemistry laboratory with mass spectrometer, aerosols, and ice core">
+        </div>
+        <h4>Track A: Lab, Instruments &amp; Field Campaigns</h4>
+        <p>Ideal if you enjoy hands-on physics, chemistry, lasers, mass spectrometers, and aircraft or mountain-station measurements (e.g., Frankfurt IAU, TROPOS, MPIC, AWI).</p>
+      </div>
+      <div class="card">
+        <div class="feature-img" style="margin-bottom:14px">
+          <img src="assets/images/research-satellites-ai.jpg" alt="Earth observation satellite scanning storm clouds with numerical climate grid">
+        </div>
+        <h4>Track B: Satellites, Supercomputers &amp; AI</h4>
+        <p>Ideal if you love coding, fluid dynamics, satellite data, high-performance computing, and machine learning (e.g., Frankfurt Mesoscale, MPI-M, DLR, ECMWF, DWD).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Explore 12 Active Research Topics</h2>
+    <p class="sub">Click a category below to filter topics. Each card shows <strong>what it is</strong>, <strong>why it matters</strong>, and <strong>what tools you learn</strong>.</p>
 
     <div class="filter-bar" data-filter-group=".research-item">
       <button class="filter-btn active" data-filter="all">All Topics (12)</button>
@@ -48,82 +111,178 @@
       <button class="filter-btn" data-filter="experimental">Experimental &amp; Field</button>
     </div>
 
-    <div class="research">
-      <div class="r-item research-item" data-category="aerosols modelling">
-        <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
-        <h4>Aerosol Loading in the Future Atmosphere (ALFA)</h4>
-        <p>Investigating how atmospheric aerosol burdens will evolve under changing emissions and climate, and what that means for radiative forcing and regional air quality.</p>
+    <div class="research-grid">
+      <div class="r-card research-item" data-category="aerosols modelling">
+        <div>
+          <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
+          <h4>Aerosol Loading in the Future Atmosphere (ALFA)</h4>
+          <p>Investigates how atmospheric particle levels will change in future decades as emissions and climate shift.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Aerosols cool the planet by reflecting sunlight, so cleaner air can temporarily accelerate warming.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Climate Models</span>
+          <span class="tool-tag">Python</span>
+          <span class="tool-tag">Radiative Forcing</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="aerosols experimental">
-        <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
-        <h4>Aerosolomics Database &amp; Secondary Organic Aerosol (SOA)</h4>
-        <p>Secondary organic aerosol forms from the oxidation of biogenic and anthropogenic volatile organic compounds. Research identifies chemical composition, marker compounds, and dimer esters—reducing a major source of uncertainty in global climate models.</p>
+      <div class="r-card research-item" data-category="aerosols experimental">
+        <div>
+          <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
+          <h4>Aerosolomics &amp; Secondary Organic Aerosol (SOA)</h4>
+          <p>Identifies chemical marker compounds and dimer esters formed when organic gases oxidize into particles.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> SOA is one of the largest sources of uncertainty in global climate and air-quality models.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Mass Spectrometry</span>
+          <span class="tool-tag">Organic Chemistry</span>
+          <span class="tool-tag">Data Mining</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="aerosols experimental">
-        <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU / AWI</span>
-        <h4>Organic Aerosol Tracers in Ice Cores</h4>
-        <p>Developing quantification methods for organic aerosol tracers preserved in glacial ice cores, linking past atmospheric composition and wildfire/biogenic history to long-term climate change.</p>
+      <div class="r-card research-item" data-category="aerosols experimental">
+        <div>
+          <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU / AWI</span>
+          <h4>Organic Aerosol Tracers in Ice Cores</h4>
+          <p>Measures ancient wildfire and vegetation molecules trapped inside polar and alpine glacial ice layers.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Turns ice cores into a chemical time machine showing how Earth's atmosphere behaved thousands of years ago.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Ice-Core Analysis</span>
+          <span class="tool-tag">Trace Quantification</span>
+          <span class="tool-tag">Paleoclimate</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="aerosols experimental">
-        <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
-        <h4>Aerosols, Health &amp; Megacity PM2.5 Characterization</h4>
-        <p>Chemical characterization of fine particulate matter (PM2.5) in megacities using extraction workflows and ultra-high-performance liquid chromatography (UHPLC) coupled to high-resolution mass spectrometry.</p>
+      <div class="r-card research-item" data-category="aerosols experimental">
+        <div>
+          <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
+          <h4>Megacity PM2.5 &amp; Human Health</h4>
+          <p>Breaks down the exact chemical makeup of toxic fine particulate matter (PM2.5) in densely populated cities.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Helps governments target the most harmful pollution sources rather than treating all dust equally.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">UHPLC-HRMS</span>
+          <span class="tool-tag">Air Quality</span>
+          <span class="tool-tag">Lab Extraction</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="experimental aerosols">
-        <span class="pill blue">Experimental &amp; Field</span><span class="pill">Frankfurt IAU</span>
-        <h4>Ultrafine Particles from Aviation</h4>
-        <p>Measurement and physical/chemical characterization of ultrafine particles emitted by aircraft—critical for understanding airport-adjacent air quality and cloud-condensation nuclei.</p>
+      <div class="r-card research-item" data-category="experimental aerosols">
+        <div>
+          <span class="pill blue">Experimental &amp; Field</span><span class="pill">Frankfurt IAU</span>
+          <h4>Ultrafine Particles from Aviation</h4>
+          <p>Measures nanoparticles emitted by jet engines near major airports (such as Frankfurt Airport) and in flight corridors.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Ultrafine particles affect both local airport air quality and high-altitude contrail cloud formation.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Particle Counters</span>
+          <span class="tool-tag">Field Campaigns</span>
+          <span class="tool-tag">Time-Series</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="aerosols">
-        <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
-        <h4>Trace Metals &amp; Organic Molecule Transformation</h4>
-        <p>Studying how trace metals catalyze or alter the chemical transformation of organic molecules inside atmospheric droplets and aerosol particles.</p>
+      <div class="r-card research-item" data-category="aerosols">
+        <div>
+          <span class="pill blue">Aerosols &amp; Chemistry</span><span class="pill">Frankfurt IAU</span>
+          <h4>Trace Metals &amp; Molecule Transformation</h4>
+          <p>Studies how tiny amounts of metals (iron, copper) speed up chemical reactions inside atmospheric cloud droplets.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Explains how harmless gases rapidly transform into persistent particulate pollution inside fog and clouds.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Multiphase Chemistry</span>
+          <span class="tool-tag">Kinetics</span>
+          <span class="tool-tag">Spectroscopy</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="experimental">
-        <span class="pill blue">Experimental &amp; Field</span><span class="pill">Frankfurt IAU / TROPOS</span>
-        <h4>Experimental Atmospheric Research &amp; Mass Spectrometry</h4>
-        <p>Laboratory and field studies of nucleation and gas-particle interactions, including instrument development such as nitrate Chemical Ionization Atmospheric Pressure interface Time-of-Flight (CI-APi-TOF) mass spectrometers.</p>
+      <div class="r-card research-item" data-category="experimental">
+        <div>
+          <span class="pill blue">Experimental &amp; Field</span><span class="pill">Frankfurt IAU / TROPOS</span>
+          <h4>Experimental Research &amp; CI-APi-TOF Instruments</h4>
+          <p>Builds and operates ultra-sensitive nitrate mass spectrometers that detect new particle formation in real time.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Lets scientists watch invisible gas molecules cluster into brand-new aerosol particles as it happens.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">CI-APi-TOF</span>
+          <span class="tool-tag">Hardware &amp; Optics</span>
+          <span class="tool-tag">Calibration</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="modelling">
-        <span class="pill blue">Climate &amp; Modelling</span><span class="pill">Frankfurt IAU / DWD</span>
-        <h4>Mesoscale Meteorology &amp; Regional Climate Modelling</h4>
-        <p>Convection-permitting regional climate simulations, convective hazards, heavy rainfall sensitivity to soil moisture, surface radiation budgets, and snow representation in subseasonal-to-seasonal (S2S) forecasting.</p>
+      <div class="r-card research-item" data-category="modelling">
+        <div>
+          <span class="pill blue">Climate &amp; Modelling</span><span class="pill">Frankfurt IAU / DWD</span>
+          <h4>Mesoscale Meteorology &amp; Regional Climate</h4>
+          <p>Runs high-resolution simulations of severe thunderstorms, heavy rainfall, soil moisture feedbacks, and seasonal snow.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Improves extreme flood warnings and local climate projections for cities, agriculture, and infrastructure.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">WRF / ICON</span>
+          <span class="tool-tag">Supercomputing</span>
+          <span class="tool-tag">Python / NetCDF</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="remote">
-        <span class="pill blue">Remote Sensing &amp; AI</span><span class="pill">DLR / EUMETSAT / Bremen</span>
-        <h4>Satellite Remote Sensing &amp; Radiative Transfer</h4>
-        <p>Using geostationary (Meteosat/MTG) and polar-orbiting (Sentinel, MetOp, EPS-SG) instruments to retrieve cloud properties, atmospheric temperature/humidity profiles, and trace gases via inverse radiative transfer methods.</p>
+      <div class="r-card research-item" data-category="remote">
+        <div>
+          <span class="pill blue">Remote Sensing &amp; AI</span><span class="pill">DLR / EUMETSAT / Bremen</span>
+          <h4>Satellite Remote Sensing &amp; Radiative Transfer</h4>
+          <p>Converts raw light and infrared signals from Meteosat, Sentinel, and MetOp satellites into global cloud and gas maps.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Satellites are the only way to monitor Earth's entire atmosphere continuously—over oceans, deserts, and poles.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Radiative Transfer</span>
+          <span class="tool-tag">Satpy / Xarray</span>
+          <span class="tool-tag">Inverse Methods</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="remote modelling">
-        <span class="pill blue">Remote Sensing &amp; AI</span><span class="pill">ECMWF / MPI-M / Jülich</span>
-        <h4>AI &amp; Machine Learning for Weather &amp; Climate</h4>
-        <p>Training physics-informed neural networks, data-driven global forecasting models, statistical downscaling of climate projections, and automated satellite cloud/aerosol classification.</p>
+      <div class="r-card research-item" data-category="remote modelling">
+        <div>
+          <span class="pill blue">Remote Sensing &amp; AI</span><span class="pill">ECMWF / MPI-M / Jülich</span>
+          <h4>AI &amp; Machine Learning for Weather &amp; Climate</h4>
+          <p>Trains neural networks and foundation models to forecast weather faster, downscale climate maps, and classify clouds.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> AI weather models can generate 10-day global forecasts in minutes instead of hours on a supercomputer.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">PyTorch</span>
+          <span class="tool-tag">Physics-Informed ML</span>
+          <span class="tool-tag">HPC / GPUs</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="modelling experimental">
-        <span class="pill blue">Climate &amp; Modelling</span><span class="pill">TROPOS / Leipzig / KIT</span>
-        <h4>Cloud Microphysics &amp; Aerosol–Cloud Interactions</h4>
-        <p>Understanding how aerosol particles act as cloud condensation nuclei (CCN) and ice-nucleating particles (INP), controlling cloud albedo, lifetime, and precipitation.</p>
+      <div class="r-card research-item" data-category="modelling experimental">
+        <div>
+          <span class="pill blue">Climate &amp; Modelling</span><span class="pill">TROPOS / Leipzig / KIT</span>
+          <h4>Cloud Microphysics &amp; Precipitation</h4>
+          <p>Explores how dust and soot particles trigger liquid cloud droplets or ice crystals, controlling rain and cloud brightness.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Clouds are Earth's thermostat—small microphysical changes can dramatically alter regional rainfall.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Lidar / Radar</span>
+          <span class="tool-tag">Cloud Chamber</span>
+          <span class="tool-tag">Fluid Dynamics</span>
+        </div>
       </div>
 
-      <div class="r-item research-item" data-category="modelling experimental">
-        <span class="pill blue">Climate &amp; Modelling</span><span class="pill">Hamburg / Oldenburg / KIT</span>
-        <h4>Boundary Layer Turbulence &amp; Wind Energy Meteorology</h4>
-        <p>Studying atmospheric boundary-layer structure, coastal wind profiles, and offshore wind-farm wakes using lidar measurements and large-eddy simulations (LES).</p>
+      <div class="r-card research-item" data-category="modelling experimental">
+        <div>
+          <span class="pill blue">Climate &amp; Modelling</span><span class="pill">Hamburg / Oldenburg / KIT</span>
+          <h4>Boundary Layer &amp; Wind Energy Meteorology</h4>
+          <p>Measures and simulates turbulent wind flows near Earth's surface, coastal zones, and offshore wind-farm wakes.</p>
+          <div class="r-card-why"><strong>Why it matters:</strong> Directly powers Europe's renewable energy grid by predicting wind &amp; solar power output accurately.</div>
+        </div>
+        <div class="r-card-tools">
+          <span class="tool-tag">Doppler Lidar</span>
+          <span class="tool-tag">LES Modelling</span>
+          <span class="tool-tag">Turbulence</span>
+        </div>
       </div>
     </div>
 
     <div class="callout ok" style="margin-top:24px">
-      <strong>Tip for your M.Sc. thesis &amp; motivation letter:</strong> Decide early whether you prefer <em>lab/field instrumentation</em> (mass spectrometry, lidar, aircraft campaigns) or <em>modelling &amp; data science</em> (Python, climate models, satellite retrievals, ML). Mentioning 1–2 specific research groups in your statement of purpose makes your application stand out.
+      <strong>Tip for your M.Sc. thesis &amp; motivation letter:</strong> Decide early whether you prefer <em>Track A (lab/field instrumentation)</em> or <em>Track B (modelling, satellites &amp; AI)</em>. Mentioning 1–2 specific topics above in your statement of purpose shows professors you understand their work.
     </div>
   </div>
 </section>
