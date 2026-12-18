@@ -648,7 +648,7 @@ td strong {
   color: var(--muted);
 }
 
-/* Research items */
+/* Research items & visual cards */
 .research {
   display: grid;
   gap: 12px;
@@ -671,6 +671,98 @@ td strong {
   margin: 0;
   color: var(--muted);
   font-size: 0.91rem;
+}
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.r-card {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.r-card[data-category*="remote"],
+.r-card[data-category*="modelling"] {
+  border-top-color: var(--accent2);
+}
+
+.r-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: #bfd4eb;
+}
+
+.r-card h4 {
+  margin: 8px 0 6px;
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.r-card p {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.r-card-why {
+  background: #f8fafc;
+  border-left: 3px solid var(--accent2);
+  padding: 8px 11px;
+  border-radius: 6px;
+  font-size: 0.87rem;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.r-card-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+  font-size: 0.78rem;
+}
+
+.tool-tag {
+  background: #f1f5fa;
+  color: #334155;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+@keyframes pulseFlow {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+.pulse-dot {
+  animation: pulseFlow 2.4s ease-in-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (max-width: 760px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Interactive Checklist */

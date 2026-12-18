@@ -10,6 +10,7 @@ A responsive, multi-page static website designed to motivate students to study a
 - `study-in-germany.html` — Filterable German university comparison + Goethe University Frankfurt spotlight
 - `careers-germany.html` — Research institutes, EUMETSAT/ECMWF/DWD, reinsurance, climate-tech, and post-study visa pathways
 - `application-guide.html` — Interactive readiness checklist, uni-assist steps, APS, DAAD, blocked account, and timeline
+- `life-and-laws.html` — German laws, residence rules, social etiquette, and student focus guidelines
 - `assets/css/styles.css` — Shared stylesheet
 - `assets/js/main.js` — Mobile nav toggle, interactive filters, and `localStorage` checklist
 - `assets/images/` — Custom scientific illustrations
